@@ -1,0 +1,14 @@
+query GetAnimeList($page: Int) {
+  Page(page: $page, perPage: 10) {
+    media(type: ANIME) {
+      id
+      title {
+        romaji
+      }
+      coverImage {
+        large
+      }
+      averageScore
+    }
+  }
+}
